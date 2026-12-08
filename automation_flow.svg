@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 350" font-family="'Noto Sans JP', sans-serif">
+  <rect width="560" height="350" fill="#f6f8fa"/>
+  <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#59636e"/></marker></defs>
+  <text x="280" y="38" text-anchor="middle" font-size="17" font-weight="700" fill="#1f2328">注文処理の自動化</text>
+  <rect x="30" y="140" width="140" height="64" rx="10" fill="#fff" stroke="#d1d9e0" stroke-width="2"/>
+  <text x="100" y="168" text-anchor="middle" font-size="15" fill="#1f2328">販売サイトの</text>
+  <text x="100" y="190" text-anchor="middle" font-size="15" fill="#1f2328">注文情報</text>
+  <rect x="215" y="130" width="130" height="84" rx="10" fill="#ddf4ff" stroke="#0969da" stroke-width="2"/>
+  <text x="280" y="166" text-anchor="middle" font-size="15" font-weight="700" fill="#0969da">自動入力</text>
+  <text x="280" y="190" text-anchor="middle" font-size="13" fill="#0969da">Python / VBA</text>
+  <rect x="390" y="78" width="140" height="64" rx="10" fill="#fff" stroke="#d1d9e0" stroke-width="2"/>
+  <text x="460" y="106" text-anchor="middle" font-size="15" fill="#1f2328">Access</text>
+  <text x="460" y="127" text-anchor="middle" font-size="13" fill="#59636e">注文・商品管理</text>
+  <rect x="390" y="202" width="140" height="64" rx="10" fill="#fff" stroke="#d1d9e0" stroke-width="2"/>
+  <text x="460" y="230" text-anchor="middle" font-size="15" fill="#1f2328">発送票作成</text>
+  <text x="460" y="251" text-anchor="middle" font-size="13" fill="#59636e">ヤマト運輸のシステム</text>
+  <line x1="170" y1="172" x2="211" y2="172" stroke="#59636e" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="345" y1="158" x2="386" y2="118" stroke="#59636e" stroke-width="2" marker-end="url(#a)"/>
+  <line x1="345" y1="186" x2="386" y2="226" stroke="#59636e" stroke-width="2" marker-end="url(#a)"/>
+  <text x="280" y="318" text-anchor="middle" font-size="14" fill="#59636e">手入力 × 2か所 + 2人で確認 → 数回の操作で完了</text>
+</svg>

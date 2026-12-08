@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>通販業務の注文処理の自動化 | Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="inner">
+    <a href="./">Portfolio</a>
+    <ul>
+      <li><a href="./#about">About</a></li>
+      <li><a href="./#skills">Skills</a></li>
+      <li><a href="./#works">Works</a></li>
+      <li><a href="./#research">Research</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="detail">
+
+  <a class="back" href="./#works">← Works</a>
+  <h1>通販業務の注文処理の自動化</h1>
+  <p class="lead">家業の模型通販店で、手作業の転記をなくした業務改善</p>
+
+  <div class="thumb shot"><img src="automation_flow.svg" alt="注文処理の自動化の流れ"></div>
+
+  <table class="facts">
+    <tr><th>対象</th><td>家業の木製帆船模型の専門店(通販)</td></tr>
+    <tr><th>期間</th><td>2023年頃</td></tr>
+    <tr><th>開発体制</th><td>個人(課題の発見と提案から、実装・導入まで)</td></tr>
+    <tr><th>使用技術</th><td>Python、VBA、Microsoft Access</td></tr>
+    <tr><th>ソースコード</th><td>非公開(店舗の業務データを扱うため)</td></tr>
+  </table>
+
+  <section>
+    <h2>課題</h2>
+    <p>1日5〜10件ほどの注文について、住所や商品の情報を、Accessと発送票作成システムの2か所へそれぞれ手で入力していました。入力ミスが起きやすく、2人で何度も確認する運用になっていました。</p>
+    <p>また、Access内の商品データと販売サイト側の商品データで、商品IDや属性の定義が揃っておらず、管理が複雑になっていました。</p>
+  </section>
+
+  <section>
+    <h2>やったこと</h2>
+    <ul>
+      <li>
+        <b>業務とデータの流れの整理</b>
+        <span>まず業務全体の流れとデータの流れを書き出し、どこに無駄や重複があるかを分析。</span>
+      </li>
+      <li>
+        <b>商品データの管理方法の統一</b>
+        <span>販売サイト側の商品データを、Accessの商品IDや属性の定義に合わせて整理・統一。</span>
+      </li>
+      <li>
+        <b>注文情報の自動入力</b>
+        <span>注文情報をAccessとヤマト運輸の発送票作成システムへ自動で入力する仕組みを、PythonとVBAで作成。</span>
+      </li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>工夫した点</h2>
+    <p>既存の仕組みへの影響を小さくすることを優先しました。日々の業務の中心であるAccess側は変えず、販売サイト側のデータをAccessに合わせる方針をとり、業務の流れも大きく変えずに導入できる形にしました。</p>
+  </section>
+
+  <section>
+    <h2>結果</h2>
+    <ul>
+      <li>Accessへの入力と発送票の作成が、数回の操作で完了するようになった</li>
+      <li>手入力の作業を大幅に減らし、2人での多重チェックを、入力内容の確認が中心の運用に変えた</li>
+      <li>商品データの管理方法が統一され、管理の一貫性が上がった。統一した商品データは、現在も店の基礎データとして使われている</li>
+      <li>自動入力の仕組みは、現在は使われていない</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>学んだこと</h2>
+    <p>まず現場を観察して本当の問題を把握すること、そして技術的にできる方法を選ぶだけでなく、既存のシステムや運用への影響まで考えて改善策を選ぶことの大切さを学びました。</p>
+  </section>
+
+</main>
+
+<footer>© 2026 小西 史人</footer>
+
+</body>
+</html>
